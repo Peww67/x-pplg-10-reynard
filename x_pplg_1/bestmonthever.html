@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bulan Paling Berkesan di 2025</title>
+  <meta name="description" content="Satu halaman refleksi tentang bulan paling berkesan di tahun 2025." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #111827;
+      --accent: #22d3ee;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --ring: rgba(34, 211, 238, 0.3);
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; background: var(--bg); color: var(--text); font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+    a { color: var(--accent); text-decoration: none; }
+    a:focus, button:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .container { max-width: 980px; margin: 0 auto; padding: 32px 20px 80px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 0; border-bottom: 1px solid #1f2937; }
+    .brand { display: flex; align-items: center; gap: 12px; }
+    .logo { width: 40px; height: 40px; border-radius: 10px; background: linear-gradient(135deg, #22d3ee, #8b5cf6); box-shadow: 0 0 0 6px var(--ring); }
+    .title { font-weight: 800; letter-spacing: 0.4px; }
+    .sub { color: var(--muted); font-size: 14px; }
+    .hero { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 24px; padding: 28px 0; }
+    .card { background: var(--card); border: 1px solid #1f2937; border-radius: 16px; padding: 22px; box-shadow: 0 12px 24px rgba(0,0,0,0.25); }
+    .month-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(34,211,238,0.12); color: var(--accent); border: 1px solid rgba(34,211,238,0.35); padding: 8px 12px; border-radius: 999px; font-weight: 600; }
+    .hero h1 { margin: 16px 0 8px; font-size: 32px; line-height: 1.2; }
+    .hero p { color: var(--muted); font-size: 16px; }
+    .photo { aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; border: 1px solid #1f2937; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .sections { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 24px; }
+    .sections h3 { margin: 0 0 8px; font-size: 18px; }
+    .list { display: grid; gap: 10px; }
+    .list-item { display: grid; gap: 6px; background: #0b1220; border: 1px solid #1f2937; padding: 12px; border-radius: 12px; }
+    .label { font-weight: 600; }
+    .muted { color: var(--muted); font-size: 14px; }
+    .cta { display: flex; gap: 12px; margin-top: 18px; }
+    .btn { background: #111827; border: 1px solid #1f2937; color: var(--text); padding: 10px 14px; border-radius: 10px; font-weight: 600; }
+    .btn.accent { background: var(--accent); border-color: transparent; color: #0b1220; }
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid #1f2937; color: var(--muted); font-size: 14px; }
+    .credits { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .chip { background: #0b1220; border: 1px solid #1f2937; padding: 8px 12px; border-radius: 999px; font-size: 13px; }
+    @media (max-width: 820px) {
+      .hero { grid-template-columns: 1fr; }
+      .sections { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand" role="banner">
+        <div class="logo" aria-hidden="true"></div>
+        <div>
+          <div class="title">Refleksi 2025</div>
+          <div class="sub">Satu bulan, banyak cerita</div>
+        </div>
+      </div>
+      <nav aria-label="tautan cepat">
+        <a href="#bulan">Bulan</a> · <a href="#momen">Momen</a> · <a href="#pelajaran">Pelajaran</a> · <a href="#rencana">Rencana</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero card" id="bulan" aria-labelledby="judul-bulan">
+        <span class="month-badge" aria-label="bulan paling berkesan">Desember 2025</span>
+        <h1 id="judul-bulan">Bulan paling berkesan: Desember 2025</h1>
+        <p>Penutup tahun yang menghangatkan: merayakan pencapaian, menata ulang prioritas, dan menyalakan harapan baru untuk langkah berikutnya.</p>
+        <div class="photo" aria-label="foto suasana bulan berkesan">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=1600&auto=format&fit=crop" alt="Momen berkesan di Desember: lampu-lampu hangat dan suasana reflektif" />
+        </div>
+        <div class="cta">
+          <a class="btn accent" href="#rencana">Lihat rencana 2026</a>
+          <a class="btn" href="#momen">Telusuri momen</a>
+        </div>
+      </section>
+
+      <section class="sections">
+        <article class="card" id="momen" aria-labelledby="judul-momen">
+          <h3 id="judul-momen">Momen inti</h3>
+          <div class="list">
+            <div class="list-item">
+              <div class="label">Perayaan kecil yang bermakna</div>
+              <div class="muted">Meringkas perjalanan setahun penuh dengan kehangatan, tanpa perlu kemewahan.</div>
+            </div>
+            <div class="list-item">
+              <div class="label">Refleksi tim</div>
+              <div class="muted">Menyusun daftar “yang berhasil”, “yang perlu disesuaikan”, dan “yang akan dicoba”.</div>
+            </div>
+            <div class="list-item">
+              <div class="label">Menutup loop</div>
+              <div class="muted">Membereskan hal-hal tertunda agar memasuki tahun baru dengan ringan.</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" id="pelajaran" aria-labelledby="judul-pelajaran">
+          <h3 id="judul-pelajaran">Pelajaran yang tinggal</h3>
+          <div class="grid-3">
+            <div class="chip">Konsistensi mengalahkan intensitas</div>
+            <div class="chip">Dokumentasi = kejelasan tim</div>
+            <div class="chip">Umpan balik instan membantu fokus</div>
+            <div class="chip">Prioritas harus terlihat</div>
+            <div class="chip">Ritme kerja sehat → hasil berkelanjutan</div>
+            <div class="chip">Perayaan kecil menjaga semangat</div>
+          </div>
+        </article>
+      </section>
+
+      <section class="card" id="rencana" aria-labelledby="judul-rencana" style="margin-top:24px;">
+        <h3 id="judul-rencana">Rencana ringan untuk 2026</h3>
+        <ul class="list" style="list-style: none; padding-left: 0;">
+          <li class="list-item">
+            <div class="label">Tema tahun</div>
+            <div class="muted">Clarity & Momentum — fokus pada kejelasan tujuan dan langkah kecil yang konsisten.</div>
+          </li>
+          <li class="list-item">
+            <div class="label">Kebiasaan mingguan</div>
+            <div class="muted">Review 30 menit + prioritas 3 tugas, lalu blok waktu kerja fokus 90 menit.</div>
+          </li>
+          <li class="list-item">
+            <div class="label">Ritual tim bulanan</div>
+            <div class="muted">Retro, demo kecil, dan pengumuman “1 hal membanggakan” untuk menjaga energi.</div>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <div class="credits">
+        <span>© 2025 Refleksi Tim</span>
+        <span>•</span>
+        <span>Dibuat dengan HTML + CSS · feel free to remix</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
